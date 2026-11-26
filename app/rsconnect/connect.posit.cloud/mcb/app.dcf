@@ -1,0 +1,13 @@
+name: app
+title: app
+username: mcb
+account: mcb
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a21a2c-e8a2-fe65-aace-2d5a7eeb1110
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/mcb/content/01a21a2c-e8a2-fe65-aace-2d5a7eeb1110
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
